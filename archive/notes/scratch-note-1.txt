@@ -1,0 +1,17 @@
+
+
+ability able about above accept accident according-to across action activity actually adult advantage advice after afternoon again age ago agree ahead air airport all allow almost alone along already also although always America amid among amount animal another answer any anyone anything appear area around arrive art article associate attack attend attention attitude attract author away baby back badly bank base bear beautiful because become before begin behind being believe benefit besides best better between bill birth bit black blood boat body born both brain break bring build building business busy call camp card care carry case catch cause century certain challenge chance change check child choice choose clean clear climb clock close clothes coffee college collect coming common communication company compare competition complete computer condition consider continue control conversation cost country couple course cover create culture customer daily damage dangerous daughter deal death
+
+{'back': 2, 'brain': 2, 'complete': 2, 'amount': 2, 'college': 2, 'arrive': 2, 'common': 2, 'couple': 2, 'climb': 2, 'catch': 2, 'among': 2, 'century': 2, 'around': 2, 'cost': 2, 'control': 2, 'all': 2, 'condition': 2, 'course': 2, 'deal': 2, 'create': 2, 'above': 2, 'again': 2, 'able': 2, 'change': 2, 'continue': 2, 'benefit': 2, 'certain': 2, 'consider': 2, 'cover': 2, 'check': 2, 'ahead': 2, 'chance': 2}
+
+
+
+decide decision deep describe design develop die diet difference different difficult difficulty dinner direction discover discuss door down draw dream drink drive driver drop dull during each early earn earth easily easy education effect effort either elephant else email encourage end energy English enjoy enough enter environment equipment especially even event ever every everything exam example excited exciting excuse exercise exist expect expensive experience experiment explain express face fact fail fall family famous far farm
+1.{'change': 2, 'competition': 2, 'article': 2, 'customer': 2, 'cause': 2, 'compare': 2, 'chance': 2, 'culture': 2, 'close': 2, 'bring': 2, 'attitude': 2, 'course': 2, 'amount': 2, 'condition': 2, 'continue': 2, 'consider': 2}
+2.{'effort': 2, 'decision': 2, 'expect': 2, 'excited': 2, 'exist': 2, 'equipment': 2, 'direction': 2, 'decide': 2, 'discover': 2}
+
+
+half hand happen happy hard hardly have head health hear heart heat heavy hello help here high himself history hold holiday home hope hot hotel horse hospital house hour how however human hundred hurt husband idea important improve include including increase infer influence information inside instead interesting Internet into introduce
+
+
+before action author after course catch {'attract': 2, 'choice': 2, 'arrive': 2, 'across': 2, 'death': 2, 'amount': 2, 'condition': 2, 'cover': 2, 'create': 2, 'damage': 2, 'deal': 2, 'birth': 2, 'consider': 2, 'better': 2, 'change': 2, 'continue': 2, 'culture': 2, 'break': 2}

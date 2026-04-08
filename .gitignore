@@ -1,0 +1,52 @@
+# Build outputs
+build/
+Debug/
+Release/
+out/
+
+# Generic binaries
+*.o
+*.obj
+*.d
+*.su
+*.map
+*.elf
+*.axf
+*.hex
+*.bin
+*.lst
+*.crf
+*.dep
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+.settings/
+*.project
+*.cproject
+*.launch
+
+# Keil / ARM MDK
+*.uvguix.*
+*.uvoptx
+*.bak
+*.tmp
+RTE/
+Objects/
+Listings/
+
+# STM32Cube / EIDE generated metadata
+.eide/
+.cmsis/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache (tools)
+__pycache__/
+*.pyc
